@@ -2,7 +2,7 @@
 /**
  * ===========================================================
  * SCRIPT: webhook.php
- * AUTOR: [Seu nome]
+ * AUTOR: [João Vitor Pinheiro dos Santos]
  * DESCRIÇÃO:
  *   Exemplo de Webhook PHP genérico para integração com formulários.
  *   Este código:
